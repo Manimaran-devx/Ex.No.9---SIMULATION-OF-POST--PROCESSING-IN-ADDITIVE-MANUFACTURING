@@ -48,7 +48,8 @@
 ## Output:
 <img width="1905" height="970" alt="image" src="https://github.com/user-attachments/assets/dcc19ed2-c4ec-4649-802d-2fbdc039a5be" />
 <img width="1916" height="965" alt="image" src="https://github.com/user-attachments/assets/40213a48-a139-4a32-9352-a9e03f8b7b02" />
-![Uploading image.png…]()
+<img width="1802" height="905" alt="image" src="https://github.com/user-attachments/assets/4d66126e-01b7-47b7-9ab1-ef0c8ec8e1f9" />
+
 
 ### Name: Manimaran T
 ### Register Number:26012897
